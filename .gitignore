@@ -1,0 +1,55 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# === Virtual Environments ===
+venv/
+env/
+.env/
+.venv/
+
+# === Environment / Secrets ===
+.env
+.env.*
+secrets.py
+
+# === ML Model (large binary — store in cloud/release) ===
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# === Database ===
+*.db
+*.sqlite
+*.sqlite3
+
+# === Generated / Evidence Files ===
+evidence.jpg
+video_frame_evidence.jpg
+output_evidence.mp4
+test_video.mp4
+gps_log.csv
+
+# === Temporary / OS Files ===
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Streamlit Cache ===
+.streamlit/secrets.toml
