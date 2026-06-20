@@ -224,10 +224,7 @@ python test_email.py
 
 | Name | Role |
 |---|---|
-| Tanisha Mandal | Developer |
-| Dontha Bala Vishnu Vardhan Goud | Developer |
-| Gottam Anish Reddy | Developer |
+| siva teja | Developer |
 
-**Guide:** Mr. B. Srinivasulu  
-**Department:** CSE (AI and ML)  
-**Institution:** Vidya Jyothi Institute of Technology
+**Department:** CSM(AI and ML)  
+**Institution:** siddharth institute of engineering and technology
